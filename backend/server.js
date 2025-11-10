@@ -12,6 +12,7 @@ import profileRoutes from "./routes/profile.js"
 import applicantRoutes from "./routes/applicants.js"
 import placementRoutes from "./routes/placements.js"
 import settingsRoutes from "./routes/settings.js"
+import activitiesRoutes from "./routes/activities.js"
 import { errorHandler } from "./middleware/errorHandler.js"
 import { seedDefaultUsers } from "./utils/seedUsers.js"
 
@@ -49,6 +50,7 @@ app.use("/api/profile", profileRoutes)
 app.use("/api/applicants", applicantRoutes)
 app.use("/api/placements", placementRoutes)
 app.use("/api/settings", settingsRoutes)
+app.use("/api/activities", activitiesRoutes)
 
 // Health check
 app.get("/api/health", (req, res) => {
